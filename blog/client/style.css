@@ -1,0 +1,155 @@
+button { 
+    font-family: Arial;
+    font-size: 0.90;
+    font-weight: 600;
+}
+html {
+    min-height: 100%;
+    background: linear-gradient(to right, #1e0434, #1f0b40 )
+}
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: transparent;
+    gap: 24px;
+}
+
+header {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.barra-de-pesquisa {
+    position: relative;
+    height: 50px;
+
+    background: linear-gradient(to right, #340959, #440e72);
+    box-shadow: 5px 5px 10px #140024;
+    border-radius: 22px;
+
+    margin-top: 30px;
+    margin-left: 25px;
+    margin-right: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.barra-de-pesquisa input {
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    margin: auto;
+    padding: 18px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+}
+
+.barra-de-pesquisa:hover {
+    transition: all 0.1s ease;
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+.conteudo-principal{
+    background: linear-gradient(to right, #340959, #440e72);
+    padding: 18px;
+    margin-top: 27px;
+    border-radius: 22px;
+
+    margin-left: 25px;
+    margin-right: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.conteudo-principal textarea {
+    outline: none;
+    border: none;
+    background: transparent;
+    resize: none;
+    resize: none;
+    
+}
+
+.bt-publicar {
+    background-color: #52d800;
+    box-shadow: 5px 5px 10px #140024;
+    outline: none;
+    border: none;
+    border-radius: 22px;
+    padding: 12px;
+}
+
+.bt-publicar:hover {
+    transition: all 0.5s ease;
+    transform: scale(0.95);
+}
+
+.bt-publicar:active{
+    transition: all 0.1s ease;
+    transform: scale(0.87);
+}
+
+.image-src,
+.emoji-src {
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.image-src:hover,
+.emoji-src:hover {
+    transition: all 0.5s ease;
+    transform: scale(0.95);
+}
+
+.image-src:active,
+.emoji-src:active {
+    transition: all 0.1s ease;
+    transform: scale(0.87);
+}
+
+.bt-edt-perfil{
+    background-color: #52d800;
+    box-shadow: 5px 5px 10px #140024;
+    outline: none;
+    border: none;
+    border-radius: 22px;
+}
+
+.bt-edt-perfil:active {
+    transition: all 0.1s ease;
+    transform: scale(0.87);
+}
+
+.bt-edt-perfil:hover {
+    transition: all 0.5s ease;
+    transform: scale(0.95);
+}
+
+.bt-config{
+    background: #404040;
+    outline: none;
+    border: none;
+    border-radius: 22px
+}
+
+.bt-config:active{
+    background: #4d4d4d86;
+    transform: scale(0.80)
+}
+
+.sair-bt{
+    background: none;
+    outline: none;
+    border: none;
+    border-radius: 22px;
+}
+
+.sair-bt:active{
+    transition: all 0.2 ease;
+    transform: scale(0.90)
+}
